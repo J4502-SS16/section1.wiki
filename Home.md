@@ -1,6 +1,6 @@
 # Section 1
 
-I have added two files to this wiki: Readings and Resources.
+I have added two files to this wiki: [Readings](https://github.com/J4502-SS16/section1/wiki/Readings) and [Resources](https://github.com/J4502-SS16/section1/wiki/Resources).
 
 Readings is where you'll find the reading schedule (or occasionally watching schedule, for recommended items from Treehouse).
 
