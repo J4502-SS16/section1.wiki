@@ -1,4 +1,6 @@
-This is where you'll look to find class readings and discussion guides. The week/day listed is for when the reading should be finished (in other words, we'll discuss "What is Code" on week 2, day 1; or January 26, 2016.)
+This is where you'll look to find class readings and discussion guides. The week/day listed is for when the reading should be finished (in other words, we'll discuss "What is Code" on week 2, day 1; or January 26, 2016.) You should come prepared to discuss the readings and what you've learned.
+  
+"Krug" references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product/0321965515?psc=1&redirect=true&ref_=od_aui_detailpages00), and "Wielgosik" references [How to Code in HTML and CSS](http://howtocodeinhtml.com/).
 
 ###w2d1 (Jan. 26)
 
@@ -15,3 +17,15 @@ This is where you'll look to find class readings and discussion guides. The week
 4) What are frameworks? How would they affect us?
 
 5) Are you more or less nervous about the class after reading it?
+
+###w3d1 (Feb. 2) 
+
+Wielgosik, Ch. 1-2
+
+TeamTreehouse, [Why Version Control Matters and Getting Started with Git](https://teamtreehouse.com/library/git-basics)
+
+###w3d2 (Feb. 4)
+
+Wielgosik, Ch. 3
+
+TeamTreehouse, first three items under [How to Make a Website](http://teamtreehouse.com/library/how-to-make-a-website)
