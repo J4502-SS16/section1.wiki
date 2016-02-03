@@ -46,7 +46,7 @@ TeamTreehouse, first three items under [How to Make a Website](http://teamtreeho
 
 5) If the goal of the web is knowledge, people and cats, who has agency in that scenario? 
 
-Mike Montiero, [What Is A Designer?](https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0)
+**Reading,** Mike Montiero, [What Is A Designer?](https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0)
 
 **Discussion questions** 
 
