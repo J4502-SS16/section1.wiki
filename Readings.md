@@ -29,3 +29,34 @@ TeamTreehouse, [Why Version Control Matters and Getting Started with Git](https:
 Wielgosik, Ch. 3
 
 TeamTreehouse, first three items under [How to Make a Website](http://teamtreehouse.com/library/how-to-make-a-website)
+
+###w4d1 (Feb. 9) 
+
+**Reading,** Maciej Cegłowski, [Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
+
+**Discussion Questions** 
+
+1) What was the thing that surprised you the most about it? 
+
+2) What did you learn about how technology changes that you didn’t know before?
+
+3) We’ve said that perfect is the enemy of good (or at least Voltaire did). How does that relate to what we do on the web? 
+
+4) What is the point of the web? Knowledge, people and cats, or fixing the world? 
+
+5) If the goal of the web is knowledge, people and cats, who has agency in that scenario? 
+
+Mike Montiero, [What Is A Designer?](https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0)
+
+**Discussion questions** 
+
+1) What do you think a designer does?
+
+2) What does the author think a designer does?
+
+3) What’s the difference between 1 and 2?
+
+4) How does this relate to the video from Monteiro we watched, about responsibility in design?
+
+
+
