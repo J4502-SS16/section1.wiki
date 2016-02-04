@@ -62,5 +62,5 @@ TeamTreehouse, first three items under [How to Make a Website](http://teamtreeho
 
 ##w4d2 (Feb. 11)
 
-**Reading,** Styled web page	Wielgosik, Ch. 7
+**Reading,** Wielgosik, Ch. 7
 
