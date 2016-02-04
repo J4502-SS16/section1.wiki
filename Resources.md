@@ -44,7 +44,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [How Designers Destroyed the World](https://vimeo.com/68470326)
 
-###w1d2
+###w2d1
 
 * [A Brief History of Markup](http://alistapart.com/article/a-brief-history-of-markup)
 
@@ -53,3 +53,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Vint Cerf: We Knew What We Were Unleashing on the World (Wired)](http://www.wired.com/2012/04/epicenter-isoc-famers-qa-cerf/)
 
 * [W3 Schools](http://www.w3schools.com)
+
+###w3d1 
+
+* [Project Options](https://github.com/J4502-SS16/class/wiki/Project-options)
