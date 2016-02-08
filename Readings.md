@@ -34,6 +34,10 @@ TeamTreehouse, first three items under [How to Make a Website](http://teamtreeho
 
 **Reading,** Wielgosik, Ch. 5
 
+##w4d2 (Feb. 11)
+
+**Reading,** Wielgosik, Ch. 7
+
 **Reading,** Maciej Cegłowski, [Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
 
 **Discussion Questions** 
@@ -60,7 +64,4 @@ TeamTreehouse, first three items under [How to Make a Website](http://teamtreeho
 
 4) How does this relate to the video from Monteiro we watched, about responsibility in design?
 
-##w4d2 (Feb. 11)
-
-**Reading,** Wielgosik, Ch. 7
 
