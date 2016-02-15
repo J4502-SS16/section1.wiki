@@ -65,3 +65,10 @@ TeamTreehouse, first three items under [How to Make a Website](http://teamtreeho
 
 **Reading,** Wielgosik, Ch. 7
 
+##w5d1
+
+Krug, chapters 2-3;  http://alistapart.com/article/how-we-hold-our-gadgets; http://www.niemanlab.org/2015/12/usability-overtakes-design/
+
+##w5d2
+
+Krug, chapter 9; https://www.youtube.com/watch?v=QckIzHC99Xc
