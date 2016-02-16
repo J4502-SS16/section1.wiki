@@ -57,3 +57,21 @@ Any questions, or if I forgot something, hit me up on Slack.
 ###w3d1 
 
 * [Project Options](https://github.com/J4502-SS16/class/wiki/Project-options)
+
+##w5d1 
+
+* [The Future Mundane](https://adactio.com/links/9524/)
+
+* [Election Maps](http://www-personal.umich.edu/~mejn/election/2012/)
+
+* [NYT 2012 Presidential Results](http://elections.nytimes.com/2012/results/president)
+
+* [UK 2015 Electoral Results (The Guardian)](http://www.theguardian.com/politics/ng-interactive/2015/may/07/live-uk-election-results-in-full)
+
+* [How We Hold Our Gadgets](http://alistapart.com/article/how-we-hold-our-gadgets)
+
+* [Usability Overtakes Design](http://www.niemanlab.org/2015/12/usability-overtakes-design/)
+
+* [Usability 101](https://www.nngroup.com/articles/usability-101-introduction-to-usability/)
+
+* [Why You Only Need to Test with Five Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
