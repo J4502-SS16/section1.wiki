@@ -75,3 +75,15 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Usability 101](https://www.nngroup.com/articles/usability-101-introduction-to-usability/)
 
 * [Why You Only Need to Test with Five Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
+
+##w5d2 
+
+* [Designing for Accessibility slideshare](http://www.slideshare.net/donahuephoto/designing-for-accessibility-soflux)
+
+* [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
+
+* [A Message to our Customers (Apple)](http://www.apple.com/customer-letter/)
+
+* [Sigh, JavaScript](http://sighjavascript.tumblr.com)
+
+* [Margaret Hamilton](http://floppy-diskette.tumblr.com/post/104879539950/person-i-need-to-read-about-when-finals-are)
