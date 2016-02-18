@@ -58,7 +58,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [Project Options](https://github.com/J4502-SS16/class/wiki/Project-options)
 
-##w5d1 
+###w5d1 
 
 * [The Future Mundane](https://adactio.com/links/9524/)
 
@@ -76,7 +76,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [Why You Only Need to Test with Five Users](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
 
-##w5d2 
+###w5d2 
 
 * [Designing for Accessibility slideshare](http://www.slideshare.net/donahuephoto/designing-for-accessibility-soflux)
 
