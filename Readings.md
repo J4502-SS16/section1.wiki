@@ -72,3 +72,9 @@ Krug, chapters 2-3;  http://alistapart.com/article/how-we-hold-our-gadgets; http
 ##w5d2
 
 Krug, chapter 9; https://www.youtube.com/watch?v=QckIzHC99Xc
+
+##w6d1 (Feb. 25) 
+
+* [Web Design is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
+* [The New Web Typography](https://robinrendle.com/essays/new-web-typography/)
+* [How We Read](http://alistapart.com/article/how-we-read)
