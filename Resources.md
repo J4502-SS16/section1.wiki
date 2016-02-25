@@ -87,3 +87,15 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Sigh, JavaScript](http://sighjavascript.tumblr.com)
 
 * [Margaret Hamilton](http://floppy-diskette.tumblr.com/post/104879539950/person-i-need-to-read-about-when-finals-are)
+
+###w6d2
+
+* [Type Connection (A Typography Dating Game)](http://www.typeconnection.com/)
+
+* [Linotype: The Film (Trailer)](https://vimeo.com/15032988)
+
+* [The Gatsby Example](http://jessicahische.is/internetting/gatsby/)
+
+* [The Gatsby Explainer](http://jessicahische.is/talkingtype)
+
+* [Bobulate](http://bobulate.com)
