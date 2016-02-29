@@ -78,3 +78,15 @@ Krug, chapter 9; https://www.youtube.com/watch?v=QckIzHC99Xc
 * [Web Design is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
 * [The New Web Typography](https://robinrendle.com/essays/new-web-typography/)
 * [How We Read](http://alistapart.com/article/how-we-read)
+
+##w7d2 (March 3) 
+
+* [TeamTreehouse, Mockups for Responsive Design](https://teamtreehouse.com/library/mockups-for-responsive-design); Krug, Ch. 6
+
+##w8d1, March 8
+
+* Krug, Ch. 7
+
+##w9d2, March 18 
+
+* [How Designing for Different Web Browsers is like Throwing a Dinner Party](http://patrickgarvin.com/blog/?p=1877)
