@@ -108,4 +108,3 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [Typograph: Scale and Rythym](http://lamb.cc/typograph/)
 
-* []()
