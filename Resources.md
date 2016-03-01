@@ -99,3 +99,13 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [The Gatsby Explainer](http://jessicahische.is/talkingtype)
 
 * [Bobulate](http://bobulate.com)
+
+##w7d1 
+
+* [Butterick's Practical Typography](http://practicaltypography.com)
+
+* [Interactive Guide to Blog Typography](http://www.kaikkonendesign.fi/typography/)
+
+* [Typograph: Scale and Rythym](http://lamb.cc/typograph/)
+
+* []()
