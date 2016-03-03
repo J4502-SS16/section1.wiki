@@ -108,3 +108,26 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [Typograph: Scale and Rythym](http://lamb.cc/typograph/)
 
+##w7d2 
+
+* [Why Every Movie Looks Sort of Orange and Blue](http://priceonomics.com/why-every-movie-looks-sort-of-orange-and-blue/)
+
+* [Adobe Color CC](https://color.adobe.com/create/color-wheel/)
+
+* [Web AIM: Visual Disabilities](http://webaim.org/articles/visual/colorblind)
+
+* [For Amusement Only: The life and death of the American arcade](http://www.theverge.com/2013/1/16/3740422/the-life-and-death-of-the-american-arcade-for-amusement-only)
+
+* [GrayBit](http://gray-bit.com/main.php)
+
+* [Paletton (accessibility tester)](http://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
+
+* [Why Bother With Accessibility?](https://24ways.org/2013/why-bother-with-accessibility/)
+
+* [The Great Discontent](https://thegreatdiscontent.com/interview/theron-humphrey)
+
+* [The Civil War Isn't Over](http://www.theatlantic.com/politics/archive/2015/04/the-civil-war-isnt-over/389847/)
+
+* [Rijksstudio](https://www.rijksmuseum.nl/en/rijksstudio)
+
+* [The Girl Effect](http://www.girleffect.org)
