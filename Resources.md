@@ -131,3 +131,11 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Rijksstudio](https://www.rijksmuseum.nl/en/rijksstudio)
 
 * [The Girl Effect](http://www.girleffect.org)
+
+##w10d1 (Flexbox)
+
+* [CSS Flexbox Is Entirely Logical (Almost)](https://paulrobertlloyd.com/2016/03/logical_flexbox)
+
+* [Grid Layout and Flexbox City](http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/)
+
+* [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
