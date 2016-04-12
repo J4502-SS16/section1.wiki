@@ -139,3 +139,11 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Grid Layout and Flexbox City](http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/)
 
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+#w12d1 (Javascript and jQuery)
+
+* [Sigh, JavaScript](http://sighjavascript.tumblr.com)
+
+* [Superhero.js](http://superherojs.com)
+
+* [http://eloquentjavascript.net](http://eloquentjavascript.net)
