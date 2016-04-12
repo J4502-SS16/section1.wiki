@@ -149,3 +149,5 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Eloquent JavaScript](http://eloquentjavascript.net)
 
 * [jQuery UI](http://jqueryui.com)
+
+* [If Literary Legends wrote JavaScript](http://byfat.xxx/if-hemingway-wrote-javascript)
