@@ -140,7 +140,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
-#w12d1 (Javascript and jQuery)
+##w12d1 (Javascript and jQuery)
 
 * [Sigh, JavaScript](http://sighjavascript.tumblr.com)
 
