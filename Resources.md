@@ -147,3 +147,5 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Superhero.js](http://superherojs.com)
 
 * [Eloquent JavaScript](http://eloquentjavascript.net)
+
+* [jQuery UI](http://jqueryui.com)
