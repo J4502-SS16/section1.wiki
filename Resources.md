@@ -28,7 +28,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [Webiness (Jeremy Keith)](https://adactio.com/journal/7863)
 
-* [A People's History of the Internet (The Guardian)](http://www.theguardian.com/technology/interactive/2009/oct/23/internet-arpanet)
+* [A People's History of the Internet (The Guardian)](https://www.theguardian.com/technology/series/internet-at-40)
 
 * [Stuck in Seattle](http://www.bloomberg.com/graphics/2015-bertha/)
 
