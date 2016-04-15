@@ -151,3 +151,7 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [jQuery UI](http://jqueryui.com)
 
 * [If Literary Legends wrote JavaScript](http://byfat.xxx/if-hemingway-wrote-javascript)
+
+##w14d1 (Mapping) 
+
+* [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
