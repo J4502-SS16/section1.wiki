@@ -105,3 +105,4 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
 * [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
 * [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
+* [Google Street View resources](https://www.google.com/maps/streetview/)
