@@ -152,6 +152,8 @@ Any questions, or if I forgot something, hit me up on Slack.
 
 * [If Literary Legends wrote JavaScript](http://byfat.xxx/if-hemingway-wrote-javascript)
 
-##w14d1 (Mapping) 
+##w14d2 (Mapping) 
 
 * [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
+* [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
+* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
