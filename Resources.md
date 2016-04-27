@@ -106,3 +106,5 @@ Any questions, or if I forgot something, hit me up on Slack.
 * [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
 * [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
 * [Google Street View resources](https://www.google.com/maps/streetview/)
+* [Streetview Embed](http://streetview-embed.appspot.com)
+* [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
